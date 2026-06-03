@@ -1,0 +1,14 @@
+:root {
+    --bg: #111513;
+    --card: #1b211d;
+    --gold: #d4b15f;
+    --green: #2d5a27;
+}
+
+body { background: var(--bg); color: #fff; font-family: sans-serif; }
+.page { display: none; padding: 40px; }
+.page.active { display: block; animation: fadeIn 0.5s; }
+
+#game-canvas { background: #000; display: block; margin: 20px auto; border: 2px solid var(--gold); }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
